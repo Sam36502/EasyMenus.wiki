@@ -1,10 +1,7 @@
 # The Markup Tags
 
 It's not very expansive at the moment, because there's not much you can format
-in a console window, but it's got all the basics you'd need.
-
-All of these commands use the `<` and `>` characters, but if you want to actually
-use one of them, just escape it with angle brackets: `<lt> -> '<'`
+in a console window, but it's got all the basics you'd need
 
 ## Newline `<br>`
 To add a newline use the `<br>`
