@@ -11,6 +11,9 @@ by using the escape tags:
 ## Newline `<br>`
 To add a newline use the `<br>`
 
+## Tab `<t>`
+Adds a tab
+
 ## Highlight `<mark></mark>`
 Sets the backround to yellow between the tags
 
